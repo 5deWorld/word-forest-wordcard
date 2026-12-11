@@ -1,0 +1,30 @@
+{
+  "name": "word-forest-wordcard",
+  "author": "muji_a",
+  "url": "https://github.com/5deWorld/word-forest-wordcard",
+  "version": "1.0.0",
+  "minAppVersion": "3.8.0",
+  "displayName": {
+    "default": "Word Forest Word Card",
+    "zh-CN": "词林词卡模板"
+  },
+  "description": {
+    "default": "An English word card template for SiYuan, designed for the Word Forest plugin: plant cards as trees and review by watering.",
+    "zh-CN": "配合词林插件使用的思源英语单词卡片模板：按规范建卡，即可种成树、浇水复习。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.md"
+  },
+  "keywords": [
+    "英语",
+    "单词",
+    "词卡",
+    "词林",
+    "记忆",
+    "复习",
+    "vocabulary",
+    "word card",
+    "word forest"
+  ]
+}
