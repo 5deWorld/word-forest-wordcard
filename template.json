@@ -16,6 +16,7 @@
     "default": "README.md",
     "zh-CN": "README.md"
   },
+  "icon": "icon.png",
   "keywords": [
     "英语",
     "单词",
